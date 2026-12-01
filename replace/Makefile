@@ -1,6 +1,6 @@
 install:
 	dotnet pack cli
-	dotnet tool install --global --add-source cli/bin/Release Copaster.Replace.Cli
+	dotnet tool install --global --add-source cli/bin/Release Copaster.Replace.Cli --force
 
 uninstall:
 	dotnet tool uninstall --global Copaster.Replace.Cli

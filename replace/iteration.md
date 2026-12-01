@@ -1,1 +1,1 @@
-- [ ] While replacing don't change hidden folders like `.git`
+- [x] While replacing don't change hidden folders like `.git`

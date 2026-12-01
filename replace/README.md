@@ -1,6 +1,7 @@
 # Replace
 
 Replaces literal symbols of <from> parameter to literal symbols of <to> parameter. The util replaces them accross all files AND most uniquely file and folder names.
+Hidden folders, including `.git`, are excluded from replacement.
 
 Usage:
 
