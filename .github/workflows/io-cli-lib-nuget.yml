@@ -1,0 +1,17 @@
+name: Copaster.IO.Cli.Lib Nuget
+on:
+  push:
+    paths:
+      - 'io/cli/lib/**'
+      - '.github/workflows/io-cli-lib-nuget.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    name: Pack & Publish nuget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: astorDev/versy/calver/nuget@main
+        with:
+          project: io/cli/lib/Copaster.IO.Cli.Lib
+          nuget-api-key: ${{ secrets.NUGET_API_KEY }}

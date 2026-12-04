@@ -1,0 +1,1 @@
+- [ ] Support Two Latters Abbreviations i.e. `IO.Cli.Lib` shouldn't became `Io.Cli.Lib`
