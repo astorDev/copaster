@@ -2,7 +2,7 @@ name: Copaster.Folders.UserApps Nuget
 on:
   push:
     paths:
-      - 'folders/user-apps/lib/lib/**'
+      - 'folders/user-apps/lib/**'
       - '.github/workflows/folders-user-apps-nuget.yml'
   workflow_dispatch:
 
@@ -13,5 +13,5 @@ jobs:
     steps:
       - uses: astorDev/versy/calver/nuget@main
         with:
-          project: folders/user-apps/lib/lib/Copaster.Folders.UserApps
+          project: folders/user-apps/lib/Copaster.Folders.UserApps
           nuget-api-key: ${{ secrets.NUGET_API_KEY }}
