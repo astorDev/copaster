@@ -1,0 +1,17 @@
+name: Copaster.Folders.UserApps Nuget
+on:
+  push:
+    paths:
+      - 'folders/user-apps/lib/lib/**'
+      - '.github/workflows/folders-user-apps-nuget.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    name: Pack & Publish nuget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: astorDev/versy/calver/nuget@main
+        with:
+          project: folders/user-apps/lib/lib/Copaster.Folders.UserApps
+          nuget-api-key: ${{ secrets.NUGET_API_KEY }}
