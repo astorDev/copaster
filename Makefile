@@ -105,3 +105,7 @@ pr:
 post-pr:
 	git default-and-burn
 	git pull
+
+lib:
+	dotnet new lib --output $(OUTPUT) --name Copaster.$(MODULE)
+	copaster-magic $(OUTPUT) --project=Copaster --module=$(MODULE)
