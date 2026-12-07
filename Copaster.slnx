@@ -1,5 +1,6 @@
 <Solution>
     <Project Path="magic/play/Copaster.Magic.Playground.csproj" />
+    <Project Path="folders/local-tools/lib/Copaster.Folders.LocalTools.csproj" />
     <Project Path="folders/user-apps/lib/Copaster.Folders.UserApps.csproj" />
     <Project Path="io/cli/lib/Copaster.IO.Cli.Lib.csproj" />
     <Project Path="magic/cli/Copaster.Magic.Cli.csproj" />
