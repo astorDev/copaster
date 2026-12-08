@@ -10,8 +10,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="NiceShell.Cli" Version="2026.108.104.11-cli-add-as-root" />
-    <PackageReference Include="NiceShell.Logger" Version="2026.108.101.2-cli-copaster.replaceinfolder-using-core-lib" />
+    <PackageReference Include="NiceShell.Cli" Version="2026.112.108.23" />
+    <PackageReference Include="NiceShell.Logger" Version="2026.110.126.13" />
   </ItemGroup>
 
   <ItemGroup>
