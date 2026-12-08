@@ -16,7 +16,7 @@ This module is all about providing a convenient way of using those tools folder:
 ## CLI Use
 
 ```sh
-local-tools-folder tool-a/bundles [--ensure-created=true/false]
+copaster-folders-local-tools tool-a/bundles [--ensure-created=true/false]
 ```
 
 Ensures the `.tool-a/bundles` folder inside the user profile folder exists (unless `--ensure-created` set to `false`) and returns the folder absolute-ish path to stdout:
