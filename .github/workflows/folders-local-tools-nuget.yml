@@ -1,0 +1,17 @@
+name: Copaster.Folders.LocalTools Nuget
+on:
+  push:
+    paths:
+      - 'folders/local-tools/lib/**'
+      - '.github/workflows/folders-local-tools-nuget.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    name: Pack & Publish nuget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: astorDev/versy/calver/nuget@main
+        with:
+          project: folders/local-tools/lib/Copaster.Folders.LocalTools
+          nuget-api-key: ${{ secrets.NUGET_API_KEY }}
