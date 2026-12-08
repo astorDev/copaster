@@ -107,8 +107,7 @@ post-pr:
 	git pull
 
 lib:
-	dotnet new lib --output $(OUTPUT) --name Copaster.$(MODULE)
-	copaster-magic $(OUTPUT) --project=Copaster --module=$(MODULE)
+	hesive-lib scaffold $(OUTPUT) --project=Copaster --module=$(MODULE)
 
 new-cli:
 	dotnet new cli --output $(OUTPUT) --name Copaster.$(MODULE)
