@@ -19,7 +19,7 @@ public class LocalToolsFolderCommand : Command
 
     private readonly ILogger<LocalToolsFolderCommand> logger;
 
-    public LocalToolsFolderCommand(ILogger<LocalToolsFolderCommand> logger) : base("greet", "Greet a person by name.")
+    public LocalToolsFolderCommand(ILogger<LocalToolsFolderCommand> logger) : base("local-tools-folder", "Produces full path for a local tool folder.")
     {
         Add(NameArgument);
         Add(ensureCreatedOption);
