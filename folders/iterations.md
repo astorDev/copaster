@@ -1,0 +1,2 @@
+- [ ] `Folder.Current` (cwd?)
+- [ ] support for resolution from `Environment.SpecialFolder.UserProfile`

@@ -3,6 +3,7 @@
     <Project Path="folders/local-tools/cli/Copaster.Folders.LocalTools.Cli.csproj" />
     <Project Path="folders/local-tools/lib/Copaster.Folders.LocalTools.csproj" />
     <Project Path="io/cli/lib/Copaster.IO.Cli.Lib.csproj" />
+    <Project Path="io/lib/Copaster.IO.csproj" />
     <Project Path="magic/cli/Copaster.Magic.Cli.csproj" />
     <Project Path="paste/cli/Copaster.Paste.Cli.csproj" />
     <Project Path="replace/cli/Copaster.Replace.Cli.csproj" />
